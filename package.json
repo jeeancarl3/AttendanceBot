@@ -1,0 +1,12 @@
+{
+  "name": "attendance-bot",
+  "version": "1.0.0",
+  "description": "Discord attendance bot with Kruma role points and FW pool split",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "discord.js": "^14.15.3"
+  }
+}
